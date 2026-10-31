@@ -21,7 +21,7 @@ import java.util.List;
  */
 public class FASTAReader {
 	// pattern = secuencia
-	protected byte[] content; // genoma
+	protected byte[] content; // = genoma
 	protected int validBytes; // última posición disponible dentro de mi genoma
 	//creo un array con un tamaño mayor al del genoma
 	/**
