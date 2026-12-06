@@ -19,6 +19,7 @@ import java.util.List;
  * @author mmiguel, rgarciacarmona
  *
  */
+
 public class FASTAReader {
 	// pattern = secuencia
 	protected byte[] content; // = genoma
@@ -29,6 +30,7 @@ public class FASTAReader {
 	 * 
 	 * @param fileName The name of the FASTA file.
 	 */
+	
 	public FASTAReader(String fileName) {
 		try {
 			this.readFile(fileName);
